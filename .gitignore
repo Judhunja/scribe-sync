@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+deployment_package.zip
+venv/
+.env
